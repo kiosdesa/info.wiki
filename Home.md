@@ -1,9 +1,18 @@
 # Selamat Datang Di Dokumentasi API
 Aplikasi kiosdesa.com menggunakan Rest APIs data untuk melakukan transaksi data antara pengguna dengan server, kami memiliki URL API tersendiri sesuai standarisasi API Endpoint untuk mendukung proses interaksi sistem dengan user.
 
-Kami menggunakan domain khusus untuk Endpoint sebagai parameter XHTTPS dengan nama:
+Kami menggunakan domain khusus untuk Endpoint sebagai parameter XHTTPS dengan alamat:
 <br/>[**www.bumdesapp.com**](https://bumdesapp.com)
 ### Jenis API Enpoint
+Berikut ini adalah beberapa URL APIs untuk endpoint aplikasi kiosdesa.com yang akan sering digunakan untuk melakukan transaksi dan interaksi antara pengguna dengan sistem kami.
+Salah satu contoh output API berupa JSON:
+```json
+{
+"code":200, 
+"result":"OK", 
+"database":true
+}
+```
 1. Buyer
 ```typescript
 // url endpoint
