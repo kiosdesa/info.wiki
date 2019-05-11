@@ -13,93 +13,15 @@ Salah satu contoh output API berupa JSON:
 "database":true
 }
 ```
-1. Buyer
-```typescript
-// url endpoint
-https://bumdesapp.com/api2/v3/account
 
-// body parameter
-init = 'buyer-login'
-pack = {fieldForm:{username:XXXX, password:XXXX}}
-```
-2. Seller
-```typescript
-// url endpoint
-https://bumdesapp.com/api2/v3/account
-
-// body parameter
-init = 'seller-follow'
-pack = {fieldForm:{seller_id:XXXX, following:[true/false]}}
-```
-3. Product
-```typescript
-// url endpoint
-https://bumdesapp.com/api2/v3/sensus
-
-// body parameter
-init = 'product-detail'
-pack = {fieldForm:{id:XXXX}}
-```
-4. Order
-```typescript
-// url endpoint
-https://bumdesapp.com/api2/v3/transaction
-
-// body parameter
-init = 'order-list'
-pack = {fieldForm:{id:XXXX}}
-```
-5. Payment
-```typescript
-// url endpoint
-https://bumdesapp.com/api2/v3/transaction
-
-// body parameter
-init = 'payment-list'
-pack = {fieldForm:{type:XXXX}}
-```
-6. Shipping
-```typescript
-// url endpoint
-https://bumdesapp.com/api2/v3/transaction
-
-// body parameter
-init = 'shipping-calculate'
-pack = {fieldForm:{from:XXX, to:XXX, weight:XXX, vendor:XXX, quantity:XXX}}
-```
-7. Mailling
-```typescript
-// url endpoint
-https://bumdesapp.com/api2/v3/cabinet
-
-// body parameter
-init = 'mail-order'
-pack = {fieldForm:{from:XXX, message:XXX}}
-```
-8. SMS Notification
-```typescript
-// url endpoint
-https://bumdesapp.com/api2/v3/cabinet
-
-// body parameter
-init = 'sms-order'
-pack = {fieldForm:{from:XXX, message:XXX}}
-```
-9. Push Notification
-```typescript
-// url endpoint
-https://bumdesapp.com/api2/v3/cabinet
-
-// body parameter
-init = 'push-order'
-pack = {fieldForm:{from:XXX, message:XXX}}
-```
-10. Config
-```typescript
-// url endpoint
-https://bumdesapp.com/api2/v3/config
-
-// body parameter
-init = 'config-list'
-pack = {fieldForm:{type:XXX}}
-```
+## INDEX:
+1. [Buyer](https://github.com/kiosdesa/info/wiki/API-Endpoint#buyer)
+2. [Seller](https://github.com/kiosdesa/info/wiki/API-Endpoint#seller)
+3. [Product](https://github.com/kiosdesa/info/wiki/API-Endpoint#product)
+4. [Order](https://github.com/kiosdesa/info/wiki/API-Endpoint#order)
+5. [Payment](https://github.com/kiosdesa/info/wiki/API-Endpoint#payment)
+6. [Shipping](https://github.com/kiosdesa/info/wiki/API-Endpoint#shipping)
+7. [Mailling](https://github.com/kiosdesa/info/wiki/API-Endpoint#mailling)
+8. [SMS Notification](https://github.com/kiosdesa/info/wiki/API-Endpoint#sms-notification)
+9. [Push Notification](https://github.com/kiosdesa/info/wiki/API-Endpoint#push-notification)
+10. [Config](https://github.com/kiosdesa/info/wiki/API-Endpoint#config)
