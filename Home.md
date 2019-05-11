@@ -3,7 +3,7 @@ Aplikasi kiosdesa.com menggunakan Rest APIs data untuk melakukan transaksi data 
 
 Kami menggunakan domain khusus untuk Endpoint sebagai parameter XHTTPS dengan alamat:
 <br/>[**www.bumdesapp.com**](https://bumdesapp.com)
-### Jenis API Enpoint
+### Jenis API Endpoint (V.2)
 Berikut ini adalah beberapa URL APIs untuk endpoint aplikasi kiosdesa.com yang akan sering digunakan untuk melakukan transaksi dan interaksi antara pengguna dengan sistem kami.
 Salah satu contoh output API berupa JSON:
 ```json
@@ -14,7 +14,7 @@ Salah satu contoh output API berupa JSON:
 }
 ```
 
-## INDEX:
+### INDEX ENDPOINT V.2:
 1. [Buyer](https://github.com/kiosdesa/info/wiki/API-Endpoint#buyer)
 2. [Seller](https://github.com/kiosdesa/info/wiki/API-Endpoint#seller)
 3. [Product](https://github.com/kiosdesa/info/wiki/API-Endpoint#product)
